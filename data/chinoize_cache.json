@@ -15867,6 +15867,636 @@
     }
    ],
    "url": "https://chinoizecupstats.com/tournaments/6b101ffde0b5cca158bc21f3"
+  },
+  "6b10207ce0b5cca158bc21f4": {
+   "date": "December 9, 2026",
+   "id": "6b10207ce0b5cca158bc21f4",
+   "name": "[OP18] ChinoizeCup #147 WEDNESDAY",
+   "players": 69,
+   "standings": [
+    {
+     "code": "OP14-001",
+     "country": "MX",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/rukyy",
+     "leader": "Trafalgar Law",
+     "place": 1,
+     "player": "Rukyy",
+     "record": "6-0"
+    },
+    {
+     "code": "EB05-010",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/volkiso",
+     "leader": "Nico Robin",
+     "place": 2,
+     "player": "TTP Voly",
+     "record": "5-1"
+    },
+    {
+     "code": "OP18-060",
+     "country": "ES",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/xredleg3ndx",
+     "leader": "Saint Gunko",
+     "place": 3,
+     "player": "xReDLeG3nDx",
+     "record": "5-1"
+    },
+    {
+     "code": "OP18-060",
+     "country": "ID",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/r4phin",
+     "leader": "Saint Gunko",
+     "place": 4,
+     "player": "r4phin",
+     "record": "5-1"
+    },
+    {
+     "code": "OP17-039",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/clumsi",
+     "leader": "Rocks.D.Xebec",
+     "place": 5,
+     "player": "clumsi",
+     "record": "5-1"
+    },
+    {
+     "code": "OP18-021",
+     "country": "GB",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/brandon1448",
+     "leader": "Franky",
+     "place": 6,
+     "player": "brandon1448",
+     "record": "5-1"
+    },
+    {
+     "code": "OP14-041",
+     "country": "JP",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/lilykei",
+     "leader": "Boa Hancock",
+     "place": 7,
+     "player": "LilyKei",
+     "record": "5-1"
+    },
+    {
+     "code": "OP09-042",
+     "country": "IT",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/electroblazex",
+     "leader": "Buggy",
+     "place": 8,
+     "player": "ElectroBlazeX",
+     "record": "5-1"
+    },
+    {
+     "code": "OP17-039",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/fuat",
+     "leader": "Rocks.D.Xebec",
+     "place": 9,
+     "player": "TTP Fuat",
+     "record": "4-2"
+    },
+    {
+     "code": "OP17-039",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/aceprado",
+     "leader": "Rocks.D.Xebec",
+     "place": 10,
+     "player": "AcePrado",
+     "record": "4-2"
+    },
+    {
+     "code": "OP09-042",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/matzel0307",
+     "leader": "Buggy",
+     "place": 11,
+     "player": "TTP Matzel0307",
+     "record": "4-2"
+    },
+    {
+     "code": "OP14-001",
+     "country": "UA",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/solmyr",
+     "leader": "Trafalgar Law",
+     "place": 12,
+     "player": "Solmyr",
+     "record": "4-2"
+    },
+    {
+     "code": "OP12-081",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/schnils",
+     "leader": "Koala",
+     "place": 13,
+     "player": "Schnils",
+     "record": "4-2"
+    },
+    {
+     "code": "OP15-058",
+     "country": "ES",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/lordrafa",
+     "leader": "Enel",
+     "place": 14,
+     "player": "lordRafa",
+     "record": "4-2"
+    },
+    {
+     "code": "OP15-058",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/maximusodin",
+     "leader": "Enel",
+     "place": 15,
+     "player": "maximusOdin",
+     "record": "4-2"
+    },
+    {
+     "code": "OP18-021",
+     "country": "GB",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/chinoizemarshmellor",
+     "leader": "Franky",
+     "place": 16,
+     "player": "chinoizemarshmellor",
+     "record": "4-2"
+    },
+    {
+     "code": "OP09-042",
+     "country": "IT",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/xatoliuk",
+     "leader": "Buggy",
+     "place": 17,
+     "player": "Xatoliuk",
+     "record": "4-2"
+    },
+    {
+     "code": "EB05-010",
+     "country": "PE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/canepis",
+     "leader": "Nico Robin",
+     "place": 18,
+     "player": "Canepis",
+     "record": "4-2"
+    },
+    {
+     "code": "OP18-079",
+     "country": "",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/knee",
+     "leader": "Spandam",
+     "place": 19,
+     "player": "Knee",
+     "record": "3-2"
+    },
+    {
+     "code": "ST10-002",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/kereminator",
+     "leader": "Monkey.D.Luffy",
+     "place": 20,
+     "player": "Kereminator",
+     "record": "3-3"
+    },
+    {
+     "code": "OP14-001",
+     "country": "CH",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/squcook",
+     "leader": "Trafalgar Law",
+     "place": 21,
+     "player": "Squcook",
+     "record": "3-3"
+    },
+    {
+     "code": "OP17-058",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/plaze777",
+     "leader": "Kaido",
+     "place": 22,
+     "player": "PlaZe777",
+     "record": "3-3"
+    },
+    {
+     "code": "OP18-060",
+     "country": "",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/opdeliceto",
+     "leader": "Saint Gunko",
+     "place": 23,
+     "player": "OPDeliceto",
+     "record": "3-3"
+    },
+    {
+     "code": "OP13-079",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/kevyzhou",
+     "leader": "Imu",
+     "place": 24,
+     "player": "kevyzhou",
+     "record": "3-2"
+    },
+    {
+     "code": "ST10-002",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/eckicp9",
+     "leader": "Monkey.D.Luffy",
+     "place": 25,
+     "player": "EckiCp9",
+     "record": "3-2"
+    },
+    {
+     "code": "OP18-060",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/totoro",
+     "leader": "Saint Gunko",
+     "place": 26,
+     "player": "Totoro",
+     "record": "3-3"
+    },
+    {
+     "code": "OP17-039",
+     "country": "AT",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/amri",
+     "leader": "Rocks.D.Xebec",
+     "place": 27,
+     "player": "Amri",
+     "record": "3-3"
+    },
+    {
+     "code": "OP15-058",
+     "country": "",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/jgyoza",
+     "leader": "Enel",
+     "place": 28,
+     "player": "jgyoza",
+     "record": "3-3"
+    },
+    {
+     "code": "ST10-002",
+     "country": "DK",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/spartacus2224",
+     "leader": "Monkey.D.Luffy",
+     "place": 29,
+     "player": "Spartacus2224",
+     "record": "3-3"
+    },
+    {
+     "code": "OP09-042",
+     "country": "GB",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/ninjatrain",
+     "leader": "Buggy",
+     "place": 30,
+     "player": "NinjaTrain",
+     "record": "3-3"
+    },
+    {
+     "code": "ST30-001",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/beton1996",
+     "leader": "Luffy & Ace",
+     "place": 31,
+     "player": "Beton1996",
+     "record": "3-2"
+    },
+    {
+     "code": "OP16-001",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/burdturglar",
+     "leader": "Portgas.D.Ace",
+     "place": 32,
+     "player": "BurdTurglar",
+     "record": "2-4"
+    },
+    {
+     "code": "OP18-060",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/kyodaija",
+     "leader": "Saint Gunko",
+     "place": 33,
+     "player": "Kyodaija",
+     "record": "2-2"
+    },
+    {
+     "code": "OP18-021",
+     "country": "CA",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/simpiii",
+     "leader": "Franky",
+     "place": 34,
+     "player": "Simpiii",
+     "record": "2-1"
+    },
+    {
+     "code": "ST30-001",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/wiggi",
+     "leader": "Luffy & Ace",
+     "place": 35,
+     "player": "Wiggi",
+     "record": "2-2"
+    },
+    {
+     "code": "OP12-061",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/mathisnb15",
+     "leader": "Donquixote Rosinante",
+     "place": 36,
+     "player": "mathisnb15",
+     "record": "2-2"
+    },
+    {
+     "code": "OP18-021",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/zockerdima",
+     "leader": "Franky",
+     "place": 37,
+     "player": "zockerdima",
+     "record": "2-3"
+    },
+    {
+     "code": "OP12-081",
+     "country": "BE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/cudder04",
+     "leader": "Koala",
+     "place": 38,
+     "player": "Cudder04",
+     "record": "2-4"
+    },
+    {
+     "code": "OP13-001",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/tadomari",
+     "leader": "Monkey.D.Luffy",
+     "place": 39,
+     "player": "Tadomari",
+     "record": "2-2"
+    },
+    {
+     "code": "OP18-060",
+     "country": "FR",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/gecko21",
+     "leader": "Saint Gunko",
+     "place": 40,
+     "player": "Gecko21",
+     "record": "2-4"
+    },
+    {
+     "code": "EB05-010",
+     "country": "IT",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/celix91",
+     "leader": "Nico Robin",
+     "place": 41,
+     "player": "Celix91",
+     "record": "2-3"
+    },
+    {
+     "code": "OP09-081",
+     "country": "PH",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/prootipie",
+     "leader": "Marshall.D.Teach",
+     "place": 42,
+     "player": "prootipie",
+     "record": "2-3"
+    },
+    {
+     "code": "OP09-042",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/tannerleo",
+     "leader": "Buggy",
+     "place": 43,
+     "player": "Tannerleo",
+     "record": "2-4"
+    },
+    {
+     "code": "OP18-060",
+     "country": "BO",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/domenico1997",
+     "leader": "Saint Gunko",
+     "place": 44,
+     "player": "DOMENICO1997",
+     "record": "1-2"
+    },
+    {
+     "code": "OP18-021",
+     "country": "",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/venusadept",
+     "leader": "Franky",
+     "place": 45,
+     "player": "venusadept",
+     "record": "1-2"
+    },
+    {
+     "code": "EB05-010",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/chrisa_22",
+     "leader": "Nico Robin",
+     "place": 46,
+     "player": "chrisA_22",
+     "record": "1-5"
+    },
+    {
+     "code": "OP09-042",
+     "country": "FR",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/dissonance075",
+     "leader": "Buggy",
+     "place": 47,
+     "player": "Dissonance075",
+     "record": "1-2"
+    },
+    {
+     "code": "OP14-001",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/gornik2201",
+     "leader": "Trafalgar Law",
+     "place": 48,
+     "player": "Gornik2201",
+     "record": "1-2"
+    },
+    {
+     "code": "ST10-002",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/sungodnika1996",
+     "leader": "Monkey.D.Luffy",
+     "place": 49,
+     "player": "SunGodNika1996",
+     "record": "1-2"
+    },
+    {
+     "code": "OP14-079",
+     "country": "",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/krizo",
+     "leader": "Crocodile",
+     "place": 50,
+     "player": "Krizo",
+     "record": "1-2"
+    },
+    {
+     "code": "OP18-021",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/trocheesy",
+     "leader": "Franky",
+     "place": 51,
+     "player": "trocheesy",
+     "record": "1-2"
+    },
+    {
+     "code": "OP09-042",
+     "country": "IT",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/toret00",
+     "leader": "Buggy",
+     "place": 52,
+     "player": "toret00",
+     "record": "1-3"
+    },
+    {
+     "code": "OP17-039",
+     "country": "",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/necklegs",
+     "leader": "Rocks.D.Xebec",
+     "place": 53,
+     "player": "necklegs",
+     "record": "1-2"
+    },
+    {
+     "code": "OP15-058",
+     "country": "HR",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/morow",
+     "leader": "Enel",
+     "place": 54,
+     "player": "Roko Zoric",
+     "record": "1-1"
+    },
+    {
+     "code": "OP18-021",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/petesaad4",
+     "leader": "Franky",
+     "place": 55,
+     "player": "petesaad4",
+     "record": "1-3"
+    },
+    {
+     "code": "OP14-001",
+     "country": "GB",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/sunsun",
+     "leader": "Trafalgar Law",
+     "place": 56,
+     "player": "SunSun",
+     "record": "1-2"
+    },
+    {
+     "code": "OP14-001",
+     "country": "FR",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/markiyo",
+     "leader": "Trafalgar Law",
+     "place": 57,
+     "player": "Markiyo",
+     "record": "0-2"
+    },
+    {
+     "code": "OP18-060",
+     "country": "IL",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/michaelpokemon",
+     "leader": "Saint Gunko",
+     "place": 58,
+     "player": "Michael s",
+     "record": "0-2"
+    },
+    {
+     "code": "OP09-042",
+     "country": "DE",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/spibiro",
+     "leader": "Buggy",
+     "place": 59,
+     "player": "Spibiro",
+     "record": "0-2"
+    },
+    {
+     "code": "OP18-060",
+     "country": "SK",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/wampire4sk",
+     "leader": "Saint Gunko",
+     "place": 60,
+     "player": "Wampire4SK",
+     "record": "0-3"
+    },
+    {
+     "code": "OP18-079",
+     "country": "ES",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/mikehendrix123",
+     "leader": "Spandam",
+     "place": 61,
+     "player": "mikehendrix123",
+     "record": "0-3"
+    },
+    {
+     "code": "OP15-058",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/swan",
+     "leader": "Enel",
+     "place": 62,
+     "player": "Swan",
+     "record": "0-2"
+    },
+    {
+     "code": "OP17-039",
+     "country": "",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/blaza",
+     "leader": "Rocks.D.Xebec",
+     "place": 63,
+     "player": "Blaza",
+     "record": "0-1"
+    },
+    {
+     "code": "OP17-039",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/zay2k",
+     "leader": "Rocks.D.Xebec",
+     "place": 64,
+     "player": "zay2k",
+     "record": "0-3"
+    },
+    {
+     "code": "OP15-001",
+     "country": "ES",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/musuel",
+     "leader": "Krieg",
+     "place": 65,
+     "player": "Musuel",
+     "record": "0-4"
+    },
+    {
+     "code": "OP17-039",
+     "country": "NO",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/tinnoy",
+     "leader": "Rocks.D.Xebec",
+     "place": 66,
+     "player": "tinnoy",
+     "record": "0-1"
+    },
+    {
+     "code": "OP13-004",
+     "country": "US",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/jtd",
+     "leader": "Sabo",
+     "place": 67,
+     "player": "JTD",
+     "record": "0-1"
+    },
+    {
+     "code": "ST10-002",
+     "country": "",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/illnown",
+     "leader": "Monkey.D.Luffy",
+     "place": 68,
+     "player": "Illnown",
+     "record": "0-2"
+    },
+    {
+     "code": "OP18-079",
+     "country": "IT",
+     "decklist": "https://chinoizecupstats.com/decklists/6b10207ce0b5cca158bc21f4/thebest00154",
+     "leader": "Spandam",
+     "place": 69,
+     "player": "Thebest00154",
+     "record": "0-1"
+    }
+   ],
+   "url": "https://chinoizecupstats.com/tournaments/6b10207ce0b5cca158bc21f4"
   }
  }
 }
