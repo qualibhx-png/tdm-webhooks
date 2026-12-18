@@ -31,9 +31,9 @@
   "https://en.onepiece-cardgame.com/events/pirates-party-vol4-2026.html",
   "https://en.onepiece-cardgame.com/events/malltour2027.html",
   "https://en.onepiece-cardgame.com/events/heroines-battle-vol2.html",
-  "https://en.onepiece-cardgame.com/events/store-tournament-op18.html",
+  "https://en.onepiece-cardgame.com/events/malltour2026.html",
   "https://en.onepiece-cardgame.com/events/02_560.html",
-  "https://en.onepiece-cardgame.com/events/malltour2026.html"
+  "https://en.onepiece-cardgame.com/events/store-tournament-op18.html"
  ],
  "onepiece-jp": [
   "https://www.onepiece-cardgame.com/news/restriction-2611.html",
@@ -41,6 +41,9 @@
   "https://www.onepiece-cardgame.com/news/restriction-261012.html"
  ],
  "pokemon-jp": [
+  "https://www.pokemon-card.com/info/005815.html",
+  "https://www.pokemon-card.com/info/004753.html",
+  "https://www.pokemon-card.com/info/005819.html",
   "https://www.pokemon-card.com/info/005816.html",
   "https://www.pokemon-card.com/info/005740.html",
   "https://www.pokemon-card.com/info/005559.html",
@@ -60,7 +63,6 @@
   "https://www.pokemon-card.com/info/005756.html",
   "https://www.pokemon-card.com/info/005738.html",
   "https://www.pokemon-card.com/info/005737.html",
-  "https://www.pokemon-card.com/info/004753.html",
   "https://www.pokemon-card.com/info/005728.html",
   "https://www.pokemon-card.com/info/005701.html",
   "https://www.pokemon-card.com/info/005705.html",
@@ -178,12 +180,12 @@
   "https://riftbound.leagueoflegends.com/en-us/news/announcements/product-drawing-faq/",
   "https://riftbound.leagueoflegends.com/en-us/news/organizedplay/riftbound-world-showcase",
   "https://riftbound.leagueoflegends.com/en-us/news/organizedplay/all-eyes-on-rc-europe",
-  "https://riftbound.leagueoflegends.com/en-us/news/organizedplay/radiance-rules-faq-and-clarifications",
   "https://riftbound.leagueoflegends.com/en-us/news/organizedplay/testing-start-of-game-rules",
-  "https://riftbound.leagueoflegends.com/en-us/news/announcements/riftbounds-2026-drawings",
   "https://riftbound.leagueoflegends.com/en-us/news/organizedplay/riftbound-2027-premier-play",
+  "https://riftbound.leagueoflegends.com/en-us/news/announcements/riftbounds-2026-drawings",
   "https://riftbound.leagueoflegends.com/en-us/news/organizedplay/regional-championships-competitive-integrity-prizing",
   "https://riftbound.leagueoflegends.com/en-us/news/organizedplay/riftbound-2027-local-play",
+  "https://riftbound.leagueoflegends.com/en-us/news/organizedplay/radiance-rules-faq-and-clarifications",
   "https://riftbound.leagueoflegends.com/en-us/news/announcements/preparing-for-the-radiance-pre-rift"
  ]
 }
