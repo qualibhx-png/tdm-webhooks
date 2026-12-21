@@ -1,264 +1,284 @@
 {
  "last_rankings": [
   {
-   "code": "OP18-060",
-   "entries": 112,
-   "leader": "Saint Gunko",
+   "code": "OP09-042",
+   "entries": 151,
+   "leader": "Buggy",
    "play_rate": 11.2,
    "rank": 1,
-   "record": "271-248-0",
-   "top4": 5.4,
-   "win_rate": 52.2
+   "record": "375-326-0",
+   "top4": 6.6,
+   "win_rate": 53.5
   },
   {
-   "code": "OP09-042",
-   "entries": 113,
-   "leader": "Buggy",
-   "play_rate": 11.3,
+   "code": "OP18-060",
+   "entries": 136,
+   "leader": "Saint Gunko",
+   "play_rate": 10.1,
    "rank": 2,
-   "record": "280-244-0",
-   "top4": 6.2,
-   "win_rate": 53.4
-  },
-  {
-   "code": "OP15-058",
-   "entries": 51,
-   "leader": "Enel",
-   "play_rate": 5.1,
-   "rank": 3,
-   "record": "132-106-0",
-   "top4": 9.8,
-   "win_rate": 55.5
+   "record": "335-309-0",
+   "top4": 5.9,
+   "win_rate": 52.0
   },
   {
    "code": "OP17-039",
-   "entries": 151,
+   "entries": 196,
    "leader": "Rocks.D.Xebec",
-   "play_rate": 15.0,
+   "play_rate": 14.5,
+   "rank": 3,
+   "record": "483-466-0",
+   "top4": 3.1,
+   "win_rate": 50.9
+  },
+  {
+   "code": "ST10-002",
+   "entries": 82,
+   "leader": "Monkey.D.Luffy",
+   "play_rate": 6.1,
    "rank": 4,
-   "record": "372-356-0",
-   "top4": 3.3,
-   "win_rate": 51.1
+   "record": "206-169-0",
+   "top4": 6.1,
+   "win_rate": 54.9
+  },
+  {
+   "code": "OP15-058",
+   "entries": 68,
+   "leader": "Enel",
+   "play_rate": 5.0,
+   "rank": 5,
+   "record": "179-149-0",
+   "top4": 7.4,
+   "win_rate": 54.6
   },
   {
    "code": "EB05-010",
-   "entries": 64,
+   "entries": 90,
    "leader": "Nico Robin",
-   "play_rate": 6.4,
-   "rank": 5,
-   "record": "148-159-0",
-   "top4": 6.3,
-   "win_rate": 48.2
+   "play_rate": 6.7,
+   "rank": 6,
+   "record": "210-222-0",
+   "top4": 4.4,
+   "win_rate": 48.6
   },
   {
    "code": "OP14-001",
-   "entries": 41,
+   "entries": 47,
    "leader": "Trafalgar Law",
-   "play_rate": 4.1,
-   "rank": 6,
-   "record": "96-89-0",
-   "top4": 7.3,
-   "win_rate": 51.9
+   "play_rate": 3.5,
+   "rank": 7,
+   "record": "112-101-0",
+   "top4": 6.4,
+   "win_rate": 52.6
   },
   {
    "code": "OP18-021",
-   "entries": 83,
+   "entries": 119,
    "leader": "Franky",
-   "play_rate": 8.3,
-   "rank": 7,
-   "record": "171-170-0",
-   "top4": 3.6,
-   "win_rate": 50.1
-  },
-  {
-   "code": "OP10-003",
-   "entries": 7,
-   "leader": "Sugar",
-   "play_rate": 0.7,
+   "play_rate": 8.8,
    "rank": 8,
-   "record": "18-11-0",
-   "top4": 14.3,
-   "win_rate": 62.1
+   "record": "261-252-0",
+   "top4": 2.5,
+   "win_rate": 50.9
   },
   {
-   "code": "OP09-081",
-   "entries": 8,
-   "leader": "Marshall.D.Teach",
-   "play_rate": 0.8,
-   "rank": 9,
-   "record": "25-18-0",
-   "top4": 12.5,
-   "win_rate": 58.1
+   "code": "OP13-001",
+   "entries": 45,
+   "leader": "Monkey.D.Luffy",
+   "play_rate": 3.3,
+   "rank": 10,
+   "record": "100-91-0",
+   "top4": 8.9,
+   "win_rate": 52.4
   },
   {
    "code": "OP11-040",
    "entries": 9,
    "leader": "Monkey.D.Luffy",
-   "play_rate": 0.9,
-   "rank": 10,
+   "play_rate": 0.7,
+   "rank": 11,
    "record": "23-18-0",
    "top4": 33.3,
    "win_rate": 56.1
   },
   {
-   "code": "OP13-001",
-   "entries": 38,
-   "leader": "Monkey.D.Luffy",
-   "play_rate": 3.8,
-   "rank": 11,
-   "record": "85-77-0",
-   "top4": 5.3,
-   "win_rate": 52.5
+   "code": "OP09-081",
+   "entries": 10,
+   "leader": "Marshall.D.Teach",
+   "play_rate": 0.7,
+   "rank": 12,
+   "record": "28-23-0",
+   "top4": 10.0,
+   "win_rate": 54.9
+  },
+  {
+   "code": "OP10-003",
+   "entries": 14,
+   "leader": "Sugar",
+   "play_rate": 1.0,
+   "rank": 13,
+   "record": "29-25-0",
+   "top4": 7.1,
+   "win_rate": 53.7
   },
   {
    "code": "OP18-079",
-   "entries": 43,
+   "entries": 67,
    "leader": "Spandam",
-   "play_rate": 4.3,
-   "rank": 12,
-   "record": "84-97-0",
-   "top4": 4.7,
-   "win_rate": 46.4
+   "play_rate": 5.0,
+   "rank": 15,
+   "record": "115-149-0",
+   "top4": 3.0,
+   "win_rate": 43.6
   },
   {
    "code": "OP11-041",
    "entries": 6,
    "leader": "Nami",
-   "play_rate": 0.6,
-   "rank": 13,
+   "play_rate": 0.4,
+   "rank": 16,
    "record": "11-9-0",
    "top4": 16.7,
    "win_rate": 55.0
   },
   {
-   "code": "ST10-002",
-   "entries": 60,
-   "leader": "Monkey.D.Luffy",
-   "play_rate": 6.0,
-   "rank": 14,
-   "record": "140-122-0",
-   "top4": 1.7,
-   "win_rate": 53.4
-  },
-  {
    "code": "OP13-004",
-   "entries": 23,
+   "entries": 32,
    "leader": "Sabo",
-   "play_rate": 2.3,
-   "rank": 15,
-   "record": "46-48-0",
-   "top4": 4.3,
-   "win_rate": 48.9
+   "play_rate": 2.4,
+   "rank": 17,
+   "record": "54-66-0",
+   "top4": 3.1,
+   "win_rate": 45.0
   },
   {
    "code": "OP18-041",
-   "entries": 17,
+   "entries": 18,
    "leader": "Ms. All Sunday",
-   "play_rate": 1.7,
-   "rank": 16,
-   "record": "37-43-0",
-   "top4": 5.9,
-   "win_rate": 46.3
+   "play_rate": 1.3,
+   "rank": 18,
+   "record": "37-46-0",
+   "top4": 5.6,
+   "win_rate": 44.6
   },
   {
    "code": "OP17-001",
-   "entries": 9,
+   "entries": 10,
    "leader": "Edward.Newgate",
-   "play_rate": 0.9,
-   "rank": 17,
-   "record": "17-22-0",
-   "top4": 11.1,
-   "win_rate": 43.6
-  },
-  {
-   "code": "OP14-041",
-   "entries": 7,
-   "leader": "Boa Hancock",
    "play_rate": 0.7,
-   "rank": 18,
-   "record": "20-15-0",
-   "top4": 0.0,
-   "win_rate": 57.1
+   "rank": 19,
+   "record": "19-25-0",
+   "top4": 10.0,
+   "win_rate": 43.2
   },
   {
    "code": "OP16-022",
    "entries": 5,
    "leader": "Monkey.D.Luffy",
-   "play_rate": 0.5,
-   "rank": 19,
+   "play_rate": 0.4,
+   "rank": 20,
    "record": "16-12-0",
    "top4": 0.0,
    "win_rate": 57.1
   },
   {
-   "code": "OP12-061",
-   "entries": 17,
-   "leader": "Donquixote Rosinante",
-   "play_rate": 1.7,
+   "code": "OP13-079",
+   "entries": 12,
+   "leader": "Imu",
+   "play_rate": 0.9,
    "rank": 21,
-   "record": "40-39-0",
+   "record": "27-25-0",
    "top4": 0.0,
-   "win_rate": 50.6
+   "win_rate": 51.9
+  },
+  {
+   "code": "OP12-061",
+   "entries": 20,
+   "leader": "Donquixote Rosinante",
+   "play_rate": 1.5,
+   "rank": 22,
+   "record": "49-47-0",
+   "top4": 0.0,
+   "win_rate": 51.0
+  },
+  {
+   "code": "OP14-041",
+   "entries": 11,
+   "leader": "Boa Hancock",
+   "play_rate": 0.8,
+   "rank": 23,
+   "record": "25-24-0",
+   "top4": 0.0,
+   "win_rate": 51.0
   },
   {
    "code": "OP12-081",
-   "entries": 11,
+   "entries": 14,
    "leader": "Koala",
-   "play_rate": 1.1,
-   "rank": 22,
-   "record": "27-29-0",
-   "top4": 0.0,
-   "win_rate": 48.2
-  },
-  {
-   "code": "OP18-022",
-   "entries": 26,
-   "leader": "Monkey.D.Luffy",
-   "play_rate": 2.6,
-   "rank": 23,
-   "record": "62-74-0",
-   "top4": 0.0,
-   "win_rate": 45.6
-  },
-  {
-   "code": "OP13-079",
-   "entries": 6,
-   "leader": "Imu",
-   "play_rate": 0.6,
+   "play_rate": 1.0,
    "rank": 24,
-   "record": "9-11-0",
+   "record": "32-38-0",
    "top4": 0.0,
-   "win_rate": 45.0
+   "win_rate": 45.7
   },
   {
    "code": "OP17-020",
    "entries": 9,
    "leader": "Shanks",
-   "play_rate": 0.9,
+   "play_rate": 0.7,
    "rank": 25,
    "record": "18-22-0",
    "top4": 0.0,
    "win_rate": 45.0
   },
   {
-   "code": "EB02-010",
-   "entries": 7,
+   "code": "OP18-022",
+   "entries": 29,
    "leader": "Monkey.D.Luffy",
-   "play_rate": 0.7,
+   "play_rate": 2.1,
    "rank": 26,
-   "record": "8-14-0",
+   "record": "68-85-0",
    "top4": 0.0,
-   "win_rate": 36.4
+   "win_rate": 44.4
+  },
+  {
+   "code": "OP05-098",
+   "entries": 7,
+   "leader": "Enel",
+   "play_rate": 0.5,
+   "rank": 27,
+   "record": "11-16-0",
+   "top4": 0.0,
+   "win_rate": 40.7
   },
   {
    "code": "OP18-001",
    "entries": 10,
    "leader": "Karoo",
-   "play_rate": 1.0,
-   "rank": 27,
+   "play_rate": 0.7,
+   "rank": 28,
    "record": "13-24-0",
    "top4": 0.0,
    "win_rate": 35.1
+  },
+  {
+   "code": "EB02-010",
+   "entries": 8,
+   "leader": "Monkey.D.Luffy",
+   "play_rate": 0.6,
+   "rank": 29,
+   "record": "9-17-0",
+   "top4": 0.0,
+   "win_rate": 34.6
+  },
+  {
+   "code": "ST37-001",
+   "entries": 8,
+   "leader": "Monkey.D.Luffy",
+   "play_rate": 0.6,
+   "rank": 30,
+   "record": "7-16-0",
+   "top4": 0.0,
+   "win_rate": 30.4
   }
  ]
 }
